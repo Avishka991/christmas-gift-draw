@@ -5,4 +5,4 @@ pages_build_output_dir = "./public"
 [[d1_databases]]
 binding = "DB"
 database_name = "christmas-gift-draw-db"
-database_id = "YOUR_ACTUAL_DATABASE_ID"
+database_id = "29004062-5dd0-415c-8ea6-eabc387397ae"
