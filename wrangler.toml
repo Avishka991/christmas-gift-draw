@@ -1,9 +1,8 @@
 name = "christmas-gift-draw"
-main = "src/worker.js"
 compatibility_date = "2026-12-23"
-pages_build_output_dir = "public"
+pages_build_output_dir = "./public"
 
 [[d1_databases]]
 binding = "DB"
 database_name = "christmas-gift-draw-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "YOUR_ACTUAL_DATABASE_ID"
